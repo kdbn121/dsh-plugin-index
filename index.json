@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "title": { "en": "MASH plugins for DeepSeek Harness" },
+  "description": { "en": "MASH bundles and plugins for the DeepSeek Harness agent runtime." },
+  "plugins": [
+    {
+      "name": "mash-dsh-bundle",
+      "title": "MASH bundle",
+      "description": "MASH output rules as a system prompt section, plus the mash_mashwood rewriter and the mash_model_pick routing table that keeps Claude tokens out of routine work.",
+      "icon": "icons/mash.svg",
+      "author": "MASH",
+      "homepage": "https://github.com/kdbn121/dsh-mash-bundle",
+      "repository": { "url": "https://github.com/kdbn121/dsh-mash-bundle" },
+      "metadata": { "category": "workflow", "labels": { "mash": "MASH", "rules": "Prompt rules" } },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798316214,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kdbn121/dsh-mash-bundle.git",
+            "commit": "eeb6490d98266399a38ed92c563cc4be0cd5cf98"
+          },
+          "engines": { "dsh": ">=0.3.0-rc.0 <0.4.0-0" }
+        }
+      ]
+    }
+  ]
+}
