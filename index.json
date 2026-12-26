@@ -2,6 +2,15 @@
   "format": 1,
   "title": { "en": "MASH plugins for DeepSeek Harness" },
   "description": { "en": "MASH bundles and plugins for the DeepSeek Harness agent runtime." },
+  "metadata": {
+    "categories": {
+      "workflow": { "title": { "en": "Workflow" } }
+    },
+    "labels": {
+      "mash": { "title": { "en": "MASH" } },
+      "rules": { "title": { "en": "Prompt rules" } }
+    }
+  },
   "plugins": [
     {
       "name": "mash-dsh-bundle",
@@ -11,7 +20,10 @@
       "author": "MASH",
       "homepage": "https://github.com/kdbn121/dsh-mash-bundle",
       "repository": { "url": "https://github.com/kdbn121/dsh-mash-bundle" },
-      "metadata": { "category": "workflow", "labels": { "mash": "MASH", "rules": "Prompt rules" } },
+      "metadata": {
+        "category": "workflow",
+        "labels": ["mash", "rules"]
+      },
       "versions": [
         {
           "version": "0.1.0",
