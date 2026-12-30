@@ -31,7 +31,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/kdbn121/dsh-mash-bundle.git",
-            "commit": "eeb6490d98266399a38ed92c563cc4be0cd5cf98"
+            "commit": "77fd757e98f1c55e18d72225e78adf0cf17b4fb1"
           },
           "engines": { "dsh": ">=0.3.0-rc.0 <0.4.0-0" }
         }
